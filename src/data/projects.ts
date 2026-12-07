@@ -147,6 +147,20 @@ export const projects: Project[] = [
     accent: "#c9a25e",
   },
   {
+    slug: "learnio",
+    title: "Learnio",
+    type: "E-learning Platform",
+    category: ["Next.js / React"],
+    description:
+      "Online courses platform with course search, instructors and a blog, bookmarks and cart, sign-in, multi-language routing and dark mode.",
+    stack: NEXT,
+    lang: "en",
+    device: "browser",
+    image: "/projects/learnio.webp",
+    liveUrl: "https://coursesweb-blond.vercel.app/en",
+    accent: "#ff6a3d",
+  },
+  {
     slug: "orvena",
     title: "Orvena",
     type: "E-commerce Store",
